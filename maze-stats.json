@@ -1,17 +1,17 @@
 {
   "user": "c127dev",
   "mode": "sparse",
-  "days": 371,
+  "days": 365,
   "weeks": 53,
   "activeDays": 77,
   "powerPellets": 77,
   "powerFloor": 1,
-  "ticks": 619,
-  "seconds": 34,
-  "deaths": 0,
-  "chasersEaten": 5,
+  "ticks": 649,
+  "seconds": 36,
+  "deaths": 2,
+  "chasersEaten": 1,
   "cleared": true,
   "remaining": 0,
-  "walls": 252,
-  "generated": "2026-12-19T09:23:23.082Z"
+  "walls": 247,
+  "generated": "2026-12-20T09:31:12.106Z"
 }
